@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weddings by Dinesh — Candid Wedding Photography &amp; Films</title>
+<meta name="description" content="Candid photography and films. Weddings by Dinesh, all over the globe.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--g:#12301f;--g2:#0b2015;--g3:#1b422c;--gold:#d6a550;--gl:#ecd08f;--cream:#f6f1e7;--ink:#1a2a20;--mut:#7d8a80;--line:rgba(214,165,80,.25);--fd:'Playfair Display',Georgia,serif;--fe:'Cormorant Garamond',Georgia,serif;--fb:'Jost',sans-serif}
+html{scroll-behavior:smooth}body{background:var(--cream);color:var(--ink);font-family:var(--fb);overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font-family:inherit}[hidden]{display:none!important}
+.tag{font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:14px}
+.h2{font-family:var(--fd);font-weight:400;font-size:clamp(36px,5vw,64px);line-height:1.1;color:var(--g)}
+.hr{width:44px;height:1px;background:var(--gold);margin:20px auto}
+.sub{font-family:var(--fe);font-style:italic;font-size:19px;color:var(--mut)}
+.btn{display:inline-block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;padding:15px 40px;border:1px solid var(--gold);color:var(--g2);background:linear-gradient(135deg,var(--gl),var(--gold));cursor:pointer;transition:.35s}
+.btn:hover{letter-spacing:.4em;transform:translateY(-2px);box-shadow:0 10px 30px rgba(214,165,80,.35)}
+.btn.o{background:none;color:var(--gl)}.btn.o:hover{background:rgba(214,165,80,.12)}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:rgba(11,32,21,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.logo{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+.logo img{height:50px;width:auto}
+.lg{font-family:var(--fd);font-size:28px;letter-spacing:.14em;color:var(--gold)}
+.lgs{font-size:7.5px;letter-spacing:.42em;color:var(--gl);margin-top:4px;text-transform:uppercase}
+.links{display:flex;gap:34px;align-items:center}
+.links a{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.75);transition:.3s}.links a:hover{color:var(--gold)}
+.links .cta{border:1px solid var(--gold);padding:10px 22px;color:var(--gold)}
+.bg{display:none;background:none;border:0;flex-direction:column;gap:5px;padding:6px}.bg span{width:24px;height:2px;background:var(--gold)}
+.hero{position:relative;height:100svh;min-height:600px;background:radial-gradient(ellipse at 30% 30%,var(--g3),var(--g2) 70%);overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.hbg{position:absolute;inset:0}.hbg video{width:100%;height:100%;object-fit:cover}
+.sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.8s}.sl.on{opacity:1}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(11,32,21,.45),rgba(11,32,21,.7))}
+.hc{position:relative;z-index:2;padding:0 24px;margin-top:40px}
+.hm{font-family:var(--fd);font-size:clamp(70px,14vw,170px);letter-spacing:.08em;color:var(--gold);line-height:1;font-weight:400}
+.hn{font-size:clamp(11px,1.6vw,17px);letter-spacing:.6em;color:var(--gl);margin:10px 0 26px;text-transform:uppercase}
+.ht{font-family:var(--fe);font-style:italic;font-size:clamp(18px,2.4vw,26px);color:rgba(255,255,255,.8);margin-bottom:38px}
+.hb{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.fr{position:absolute;z-index:2;width:30px;height:30px;border:0 solid var(--gold);opacity:.7}
+.fr.a{top:100px;left:30px;border-top-width:1px;border-left-width:1px}.fr.b{top:100px;right:30px;border-top-width:1px;border-right-width:1px}.fr.c{bottom:30px;left:30px;border-bottom-width:1px;border-left-width:1px}.fr.d{bottom:30px;right:30px;border-bottom-width:1px;border-right-width:1px}
+section{padding:110px 80px}
+.about{display:grid;grid-template-columns:420px 1fr;gap:80px;align-items:center;max-width:1200px;margin:0 auto}
+.ap{position:relative}.ap::before{content:'';position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold)}
+.ap img,.ap .ph{position:relative;width:100%;height:560px;object-fit:cover;display:block;background:linear-gradient(160deg,var(--g3),var(--g2))}
+.about p{font-family:var(--fe);font-size:19px;line-height:1.9;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0}
+.stats div{background:#fff;padding:22px;text-align:center}.stats b{font-family:var(--fd);font-weight:400;font-size:36px;color:var(--g);display:block}.stats span{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+.dark{background:var(--g);color:#fff;position:relative}.dark .h2{color:#fff}.dark .sub{color:rgba(255,255,255,.55)}
+.pill{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:56px auto 0}
+.pill div{border:1px solid var(--line);padding:38px 26px;text-align:center;transition:.4s}.pill div:hover{background:rgba(214,165,80,.08);transform:translateY(-4px)}
+.pill h3{font-family:var(--fd);font-weight:400;font-size:24px;color:var(--gold);margin-bottom:10px}.pill p{font-family:var(--fe);font-style:italic;font-size:17px;color:rgba(255,255,255,.65)}
+.cen{text-align:center}
+.cats{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:44px 0 36px}
+.cat{background:none;border:1px solid var(--line);color:var(--g);padding:11px 22px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.cat.on,.cat:hover{background:var(--g);color:var(--gold);border-color:var(--g)}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:1300px;margin:0 auto}
+.pc{aspect-ratio:4/5;overflow:hidden;border:0;padding:0;background:var(--g3);cursor:zoom-in}
+.pc img{width:100%;height:100%;object-fit:cover;transition:.7s}.pc:hover img{transform:scale(1.07)}
+.pc.e{cursor:default;border:1px dashed var(--line);background:none;display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1160px;margin:56px auto 0}
+.vc{position:relative;aspect-ratio:9/16;border:1px solid var(--line);background:var(--g2);cursor:pointer;padding:0;color:#fff;overflow:hidden;transition:.4s}.vc:hover{transform:translateY(-6px)}
+.vc img{width:100%;height:100%;object-fit:cover}
+.vc::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(11,32,21,.85),transparent 55%)}
+.pl{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--g2);font-size:18px;padding-left:4px}
+.vt{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:20px;font-family:var(--fd);font-style:italic;font-size:19px;text-align:left}
+.vc.e{display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.3);cursor:default}
+.st{display:flex;gap:12px;overflow-x:auto;padding:0 80px 20px;scrollbar-width:none;margin-top:50px}.st::-webkit-scrollbar{display:none}
+.st a{flex:0 0 220px;aspect-ratio:4/5;overflow:hidden;background:var(--g3)}.st img{width:100%;height:100%;object-fit:cover;transition:.6s}.st a:hover img{transform:scale(1.07)}
+.ct{display:grid;grid-template-columns:380px 1fr;gap:80px;max-width:1000px;margin:0 auto}
+.ct h2{font-family:var(--fd);font-weight:400;font-style:italic;font-size:44px;color:var(--gold);margin-bottom:18px}
+.ct p.b{font-family:var(--fe);font-style:italic;font-size:18px;line-height:1.8;color:rgba(255,255,255,.7);margin-bottom:28px}
+.ci{margin-bottom:18px}.ci small{display:block;font-size:8.5px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}.ci a{font-family:var(--fe);font-style:italic;font-size:19px}
+form .r{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}.f label{font-size:8.5px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}
+.f input,.f select,.f textarea{background:rgba(255,255,255,.05);border:1px solid var(--line);padding:13px 16px;color:#fff;font-family:var(--fe);font-style:italic;font-size:16px;outline:0;border-radius:0}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--gold)}.f select option{color:#000}.f textarea{min-height:110px;resize:vertical}
+footer{background:var(--g2);padding:60px 80px 30px;text-align:center;border-top:1px solid var(--line);color:rgba(255,255,255,.4)}
+footer .lg{display:block;margin-bottom:6px}.fs{display:flex;gap:26px;justify-content:center;margin:24px 0}.fs a{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gl)}.fs a:hover{color:var(--gold)}
+footer small{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,15,9,.97);display:none;align-items:center;justify-content:center}.lb.on{display:flex}
+.lb img{max-width:90vw;max-height:86vh}.lb iframe,.lb video{width:min(92vw,1000px);aspect-ratio:16/9;border:0;background:#000}
+.lb button{position:fixed;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--gold);font-size:18px;cursor:pointer}
+.lx{top:26px;right:30px}.lp{left:26px;top:50%}.ln{right:26px;top:50%}
+.rv{opacity:0;transform:translateY(24px);transition:1s cubic-bezier(.22,1,.36,1)}.rv.v{opacity:1;transform:none}
+@media(max-width:900px){nav{padding:0 20px}.links{position:fixed;top:78px;left:0;right:0;bottom:0;background:var(--g2);flex-direction:column;justify-content:center;gap:30px;transform:translateY(-120%);transition:.4s}.links.on{transform:none}.bg{display:flex}
+section{padding:80px 24px}.about,.ct{grid-template-columns:1fr;gap:48px}.ap img,.ap .ph{height:420px}.pill,.vg{grid-template-columns:1fr}.pg{grid-template-columns:repeat(2,1fr)}.st{padding:0 24px 20px}.st a{flex-basis:160px}form .r{grid-template-columns:1fr}.fr{display:none}footer{padding:50px 24px 24px}}
+</style></head><body>
+<nav><a href="#top" class="logo" id="nl"><span class="lg">WBD</span><span class="lgs">Weddings by Dinesh</span></a>
+<div class="links" id="lk"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#films">Films</a><a href="#contact" class="cta">Enquire</a></div>
+<button class="bg" id="bg" aria-label="Menu"><span></span><span></span><span></span></button></nav>
+
+<header class="hero" id="top"><div class="hbg" id="hbg"></div><i class="fr a"></i><i class="fr b"></i><i class="fr c"></i><i class="fr d"></i>
+<div class="hc"><h1 class="hm">WBD</h1><p class="hn">Weddings by Dinesh</p><p class="ht">Candid Photography &amp; Films</p>
+<div class="hb"><a href="#portfolio" class="btn">View Portfolio</a><a href="#contact" class="btn o">Book Your Date</a></div></div></header>
+
+<section id="about"><div class="about"><div class="ap rv" id="ap"><div class="ph"></div></div>
+<div class="rv"><span class="tag">The Storyteller</span><h2 class="h2">Moments, Left Unposed</h2><div class="hr" style="margin-left:0"></div>
+<p>I'm Dinesh. A wedding is a thousand small things nobody plans: a held breath, a stolen glance, an uncle laughing through tears. I photograph and film all of it as it truly happened.</p>
+<p>Candid in approach, cinematic in feeling, and delivered with care, for couples and families across the globe.</p>
+<div class="stats"><div><b>All</b><span>Over Globe</span></div><div><b>Candid</b><span>Photography</span></div><div><b>Films</b><span>Cinematic</span></div></div>
+<a href="#contact" class="btn">Begin Your Story</a></div></div></section>
+
+<section class="dark cen"><span class="tag">Our Philosophy</span><h2 class="h2">Why Weddings by Dinesh</h2><div class="hr"></div>
+<p class="sub" style="max-width:640px;margin:0 auto">Your day moves fast. We make sure every feeling in it is kept safe, frame by frame.</p>
+<div class="pill"><div><h3>Candid</h3><p>Real moments, caught as they happen</p></div><div><h3>Cinematic</h3><p>Light and story, framed like a film</p></div><div><h3>Timeless</h3><p>Memories that outlast the years</p></div></div></section>
+
+<section id="portfolio" class="cen"><span class="tag">Our Work</span><h2 class="h2">A Gallery of Moments</h2><div class="hr"></div><p class="sub">Every frame is a feeling. Choose a collection.</p>
+<div class="cats" id="cats"></div><div class="pg" id="pg"></div></section>
+
+<section id="films" class="dark cen"><span class="tag">Cinematic Films</span><h2 class="h2">Love in Motion</h2><div class="hr"></div><p class="sub">A window back into the most beautiful day of your life</p><div class="vg" id="vg"></div></section>
+
+<section class="cen" style="padding-left:0;padding-right:0"><span class="tag">Instagram</span><h2 class="h2">Frames We Love</h2><div class="hr"></div>
+<p class="sub">Tap any frame to see more on @weddingsby_dinesh</p><div class="st" id="st"></div></section>
+
+<section id="contact" class="dark"><div class="ct"><div class="rv"><h2>Tell Us Your Story</h2><p class="b">Share a few details about your celebration and we'll reach out to craft something perfectly yours.</p>
+<div class="ci"><small>Call / WhatsApp</small><a href="https://wa.me/919347026469" target="_blank" rel="noopener">9347026469</a></div>
+<div class="ci"><small>Instagram</small><a href="https://www.instagram.com/weddingsby_dinesh" target="_blank" rel="noopener">@weddingsby_dinesh</a></div>
+<div class="ci"><small>YouTube</small><a href="https://www.youtube.com/channel/UCLAqVX4_7l4hL_yemObcd2A" target="_blank" rel="noopener">Weddings by Dinesh</a></div></div>
+<form class="rv" onsubmit="return enq(event)"><div class="r"><div class="f"><label>Your Name *</label><input id="n" required></div><div class="f"><label>Contact Number *</label><input id="p" type="tel" required></div></div>
+<div class="r"><div class="f"><label>Date *</label><input id="d" type="date" required></div><div class="f"><label>Occasion *</label><select id="o" required><option value="" disabled selected>Select</option><option>Wedding</option><option>Engagement</option><option>Pre-Wedding</option><option>Haldi</option><option>Mehendi</option><option>Sangeet</option><option>Reception</option><option>Other</option></select></div></div>
+<div class="f"><label>Venue / City</label><input id="v"></div><div class="f"><label>Special Requirements</label><textarea id="m"></textarea></div>
+<button class="btn" type="submit">Send Enquiry on WhatsApp →</button></form></div></section>
+
+<footer><span class="lg">WBD</span><small>Weddings by Dinesh</small>
+<div class="fs"><a href="https://www.instagram.com/weddingsby_dinesh" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCLAqVX4_7l4hL_yemObcd2A" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/919347026469" target="_blank" rel="noopener">WhatsApp</a></div>
+<small>© <span id="yr"></span> Weddings by Dinesh · Candid Photography &amp; Films</small></footer>
+
+<div class="lb" id="lb"><button class="lp" id="lp">‹</button><div id="lbb"></div><button class="ln" id="ln">›</button><button class="lx" id="lx">✕</button></div>
+
+<script>
+/* CONFIG — paste your NEW JSONBin details (same bin as admin.html) */
+const JSONBIN_KEY='PASTE_JSONBIN_KEY', JSONBIN_ID='PASTE_JSONBIN_ID', PHONE='919347026469', IG='https://www.instagram.com/weddingsby_dinesh';
+const CATS=[['prewedding','Pre-Wedding'],['engagement','Engagement'],['haldi','Haldi & Mehendi'],['wedding','Wedding Day'],['reception','Reception'],['candid','Candid']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const cld=(u,t)=>(u&&u.includes('/upload/'))?u.replace('/upload/','/upload/'+t+'/'):u;
+$('#yr').textContent=new Date().getFullYear();
+$('#bg').onclick=()=>$('#lk').classList.toggle('on');
+document.querySelectorAll('#lk a').forEach(a=>a.onclick=()=>$('#lk').classList.remove('on'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+let D={},cur='prewedding',lbL=[],lbI=0,lbM='img',films=[],timer;
+async function load(){
+  if(!JSONBIN_ID.startsWith('PASTE')){try{const r=await fetch('https://api.jsonbin.io/v3/b/'+JSONBIN_ID+'/latest',{headers:{'X-Master-Key':JSONBIN_KEY}});D=(await r.json()).record||{}}catch(e){console.warn(e)}}
+  logo();hero();about();cats();films_();snap();
+}
+function logo(){const l=(D.logo||[])[0];if(l)$('#nl').innerHTML='<img src="'+esc(cld(l,'q_auto,f_auto,h_120'))+'" alt="Weddings by Dinesh">'}
+function hero(){
+  const b=$('#hbg');clearInterval(timer);const m=innerWidth<769;
+  const v=(m&&D.heroVideoMobile)?D.heroVideoMobile:(D.heroVideo||D.heroVideoMobile);
+  if(v){b.innerHTML='<video src="'+esc(cld(v,'q_auto'))+'" autoplay muted loop playsinline></video>';return}
+  const im=(D.heroImages||[]).filter(Boolean);if(!im.length)return;
+  b.innerHTML=im.map((u,i)=>'<div class="sl'+(i?'':' on')+'" style="background-image:url(\''+esc(cld(u,'q_auto,f_auto,w_1920'))+'\')"></div>').join('');
+  if(im.length>1){let i=0;const s=b.children;timer=setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},6000)}
+}
+function about(){const p=(D.aboutPhoto||[])[0];if(p)$('#ap').innerHTML='<img src="'+esc(cld(p,'q_auto,f_auto,w_900'))+'" alt="Dinesh" loading="lazy">'}
+function cats(){
+  $('#cats').innerHTML=CATS.map(([k,n])=>'<button class="cat'+(k===cur?' on':'')+'" data-k="'+k+'">'+n+'</button>').join('');
+  const im=(D[cur]||[]).filter(Boolean);
+  $('#pg').innerHTML=im.length?im.map((u,i)=>'<button class="pc" data-i="'+i+'"><img src="'+esc(cld(u,'q_auto,f_auto,w_700'))+'" alt="" loading="lazy"></button>').join(''):Array(8).fill('<div class="pc e">Coming soon</div>').join('');
+}
+$('#cats').onclick=e=>{const b=e.target.closest('.cat');if(b){cur=b.dataset.k;cats()}};
+$('#pg').onclick=e=>{const c=e.target.closest('.pc[data-i]');if(c)openLb('img',(D[cur]||[]).filter(Boolean),+c.dataset.i)};
+function poster(v){return v.type==='yt'?'https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg':cld(v.url,'so_1,w_600,h_900,c_fill,f_jpg').replace(/\.[a-z0-9]+(\?.*)?$/i,'.jpg')}
+function films_(){
+  films=(D.videos||[]).filter(Boolean);let h='';
+  for(let i=0;i<Math.max(3,films.length);i++){const v=films[i];
+    h+=v?'<button class="vc" data-i="'+i+'"><img src="'+esc(poster(v))+'" alt="" loading="lazy"><span class="pl">▶</span><span class="vt">'+esc(v.title||'Wedding Film')+'</span></button>':'<div class="vc e">Film · Coming Soon</div>'}
+  $('#vg').innerHTML=h;
+}
+$('#vg').onclick=e=>{const c=e.target.closest('.vc[data-i]');if(c)openLb('film',films,+c.dataset.i)};
+function snap(){
+  const im=(D.snapshot||[]).filter(Boolean);
+  $('#st').innerHTML=im.length?im.map(u=>'<a href="'+IG+'" target="_blank" rel="noopener"><img src="'+esc(cld(u,'q_auto,f_auto,w_600'))+'" alt="" loading="lazy"></a>').join(''):Array(6).fill('<a href="'+IG+'" target="_blank" rel="noopener"></a>').join('');
+}
+function openLb(m,l,i){lbM=m;lbL=l;lbI=i;showLb();$('#lb').classList.add('on');document.body.style.overflow='hidden'}
+function showLb(){const it=lbL[lbI],b=$('#lbb');
+  if(lbM==='img')b.innerHTML='<img src="'+esc(cld(it,'q_auto,f_auto,w_1800'))+'" alt="">';
+  else if(it.type==='yt')b.innerHTML='<iframe src="https://www.youtube.com/embed/'+it.id+'?autoplay=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>';
+  else b.innerHTML='<video src="'+esc(it.url)+'" controls autoplay playsinline></video>';
+  const m=lbL.length>1;$('#lp').style.display=$('#ln').style.display=m?'':'none'}
+function closeLb(){$('#lb').classList.remove('on');$('#lbb').innerHTML='';document.body.style.overflow=''}
+$('#lx').onclick=closeLb;$('#lp').onclick=()=>{lbI=(lbI-1+lbL.length)%lbL.length;showLb()};$('#ln').onclick=()=>{lbI=(lbI+1)%lbL.length;showLb()};
+$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};
+document.onkeydown=e=>{if(!$('#lb').classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')$('#lp').click();if(e.key==='ArrowRight')$('#ln').click()};
+function enq(e){e.preventDefault();const v=id=>$('#'+id).value.trim();
+  const t='Hi Weddings by Dinesh! Enquiry:\n\nName: '+v('n')+'\nPhone: '+v('p')+'\nDate: '+v('d')+'\nOccasion: '+v('o')+'\nVenue: '+(v('v')||'Not specified')+'\nMessage: '+(v('m')||'—');
+  window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(t),'_blank');return false}
+load();
+</script></body></html>
