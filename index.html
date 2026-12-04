@@ -153,9 +153,43 @@ section,.jr{padding:80px 24px}.port,.snap{padding:80px 0}.ph-head{padding:0 24px
 .pill,.vg{grid-template-columns:1fr}.pth{grid-template-columns:repeat(2,1fr);padding:0 24px}.pn{padding:34px 24px 48px}.g5{grid-template-columns:repeat(2,1fr)}
 .st{padding:0 24px 24px}.st a{flex-basis:160px}form .r{grid-template-columns:1fr}.fr{display:none}footer{padding:56px 24px 24px}.jb{padding:20px 40px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;filter:none}}
+.q{position:fixed;inset:0;z-index:600;background:var(--off);overflow:auto;display:none}.q.on{display:block}
+.qnav{position:sticky;top:0;z-index:5;height:72px;background:var(--g2);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.qnav a{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gl)}
+.qdots{display:flex;gap:6px}.qdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.2);transition:.3s}.qdots i.on{background:var(--gold);transform:scale(1.3)}.qdots i.dn{background:var(--gl)}
+.qwrap{display:grid;grid-template-columns:1fr 320px;align-items:start;min-height:calc(100vh - 72px)}
+.qmain{padding:56px 56px 120px;max-width:900px}
+.qside{position:sticky;top:72px;background:var(--g);color:#fff;padding:44px 30px;min-height:calc(100vh - 72px)}
+.qstep{animation:pf .4s ease}
+.qlab{font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+.qh{font-family:var(--fd);font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.1;color:var(--g);margin-bottom:12px}
+.qsub{font-family:var(--fe);font-style:italic;font-size:20px;color:var(--mut);margin-bottom:40px;line-height:1.6;max-width:520px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:18px;margin-bottom:36px}.qgrid.two{grid-template-columns:repeat(2,1fr);max-width:420px}
+.qcard{background:#fff;border:1.5px solid var(--lineg);padding:26px 16px 20px;cursor:pointer;transition:.3s;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;position:relative;user-select:none}
+.qcard:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 30px rgba(18,48,31,.1)}
+.qcard.sel{background:#fffaf0;border-color:var(--gold);box-shadow:0 6px 26px rgba(214,165,80,.25)}
+.qcard.sel::after{content:'✓';position:absolute;top:10px;right:10px;width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--g2);font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:600}
+.qic{font-size:2.3rem;line-height:1.2}.qcl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--g)}
+.qcd{font-family:var(--fe);font-style:italic;font-size:15px;color:var(--mut)}.qcp{font-family:var(--fd);font-size:18px;color:var(--gold)}
+.qctr{display:flex;align-items:center;gap:12px}.qctr button{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--lineg);background:none;cursor:pointer;font-size:16px}.qctr button:hover{border-color:var(--gold);color:var(--gold)}
+.qf{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-bottom:28px;max-width:720px}
+.qfl{display:flex;flex-direction:column;gap:8px}.qfl label{font-size:9px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.qfl input{background:transparent;border:0;border-bottom:1.5px solid var(--lineg);padding:10px 0;font-family:var(--fe);font-style:italic;font-size:19px;outline:0;color:var(--ink)}.qfl input:focus{border-color:var(--gold)}
+.qerr{color:#c0392b;font-size:14px;min-height:22px;margin-bottom:14px}
+.qbtns{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.qnext{background:var(--g);color:var(--gold);border:0;padding:17px 40px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;cursor:pointer;transition:.3s}.qnext:hover{background:var(--gold);color:var(--g2)}
+.qprev{background:none;border:0;color:var(--mut);font-size:13px;cursor:pointer;letter-spacing:.05em}.qprev:hover{color:var(--gold)}
+.sline{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px;color:rgba(255,255,255,.75)}.sline b{font-family:var(--fd);font-weight:400;color:var(--gl);white-space:nowrap}
+.qsep{height:1px;background:var(--line);margin:24px 0 18px}.qtl{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px}
+.qtot{font-family:var(--fd);font-size:42px;color:var(--gold)}.qside .qlab{margin-bottom:18px}
+.qfin{text-align:center}.qfin .qh{font-size:clamp(38px,5vw,60px)}.qbig{font-family:var(--fd);font-size:clamp(48px,7vw,80px);color:var(--gold);margin:6px 0 40px}
+.qsum{text-align:left;margin:0 0 30px}.qsum table{width:100%;border-collapse:collapse;font-size:14px}.qsum th{text-align:left;padding:12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);border-bottom:2px solid var(--lineg)}.qsum td{padding:12px;border-bottom:1px solid var(--lineg)}.qsum tfoot td{font-family:var(--fd);color:var(--gold);font-size:18px}
+.qterms{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:20px;font-size:14px;cursor:pointer}.qterms input{width:20px;height:20px;accent-color:var(--gold)}
+.qmob{display:none;position:fixed;bottom:0;left:0;right:0;z-index:7;background:var(--g2);border-top:1px solid var(--line);padding:14px 24px;align-items:center;justify-content:space-between;color:#fff}.qmob small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.5)}.qmob b{font-family:var(--fd);font-size:24px;color:var(--gold);font-weight:400}
+@media(max-width:900px){.qnav{padding:0 20px}.qwrap{grid-template-columns:1fr}.qside{display:none}.qmob{display:flex}.qmain{padding:36px 22px 130px}.qf{grid-template-columns:1fr}.qgrid{grid-template-columns:repeat(2,1fr);gap:12px}}
 </style></head><body>
 <nav><a href="#top" class="logo" id="nl"><span class="lg">WBD</span><span class="lgs">Weddings by Dinesh</span></a>
-<div class="links" id="lk"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#films">Films</a><a href="#contact" class="cta">Enquire</a></div>
+<div class="links" id="lk"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#films">Films</a><a href="#contact">Contact</a><a href="#quote" class="cta">✦ Get a Quote</a></div>
 <button class="bg" id="bg" aria-label="Menu"><span></span><span></span><span></span></button><div id="prog"></div></nav>
 
 <header class="hero" id="top"><div class="ap"></div><div class="hbg" id="hbg"></div><i class="fr a"></i><i class="fr b"></i><i class="fr c"></i><i class="fr d"></i>
@@ -182,7 +216,7 @@ section,.jr{padding:80px 24px}.port,.snap{padding:80px 0}.ph-head{padding:0 24px
 <div class="so"><div class="st" id="st"></div></div><p class="hint">← Swipe to explore →</p></section>
 
 <section class="jr"><div class="ap"></div><div class="in"><div class="hr rv"></div><h2 class="h2 rv d1">Ready to Begin<br><i>Your Journey?</i></h2><p class="sub rv d2" style="color:rgba(255,255,255,.55);max-width:520px;margin:0 auto">Every great love story deserves to be told beautifully. Let's craft yours, together.</p>
-<a href="#contact" class="jb rv d3">✦ Book Your Date →</a><p class="jn rv d3">No commitment &nbsp;·&nbsp; Free consultation &nbsp;·&nbsp; Custom packages</p></div></section>
+<a href="#quote" class="jb rv d3">✦ Build Your Quote →</a><p class="jn rv d3">No commitment &nbsp;·&nbsp; Free consultation &nbsp;·&nbsp; Custom packages</p></div></section>
 
 <section class="ct" id="contact"><div class="ap"></div><div class="cg"><div class="rv"><h2>Tell Us Your Story</h2><div class="hr" style="margin-left:0"></div><p class="b">Every great story begins with a hello. Share a few details about your celebration and we'll reach out to craft something perfectly yours.</p>
 <div class="ci"><small>Call / WhatsApp</small><a href="https://wa.me/919347026469" target="_blank" rel="noopener">9347026469</a></div>
@@ -196,6 +230,10 @@ section,.jr{padding:80px 24px}.port,.snap{padding:80px 0}.ph-head{padding:0 24px
 <footer id="ft"><span class="lg">WBD</span><small>Weddings by Dinesh</small>
 <div class="fs"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#films">Films</a><a href="https://www.instagram.com/weddingsby_dinesh" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCLAqVX4_7l4hL_yemObcd2A" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/919347026469" target="_blank" rel="noopener">WhatsApp</a></div>
 <small>© <span id="yr"></span> Weddings by Dinesh · Candid Photography &amp; Films</small></footer>
+
+<div class="q" id="quote"><div class="qnav"><a href="#top">← Back to Website</a><div class="qdots" id="qd"></div></div>
+<div class="qwrap"><main class="qmain" id="qs"></main><aside class="qside"><p class="qlab">Your Quote</p><div id="qlist"></div><div class="qsep"></div><p class="qtl">Estimated Total</p><p class="qtot" id="qt">₹0</p></aside></div>
+<div class="qmob"><small>Estimated Total</small><b id="qtm">₹0</b></div></div>
 
 <div class="lbx" id="lb" role="dialog" aria-modal="true"><button class="lp" id="lp">‹</button><div id="lbb"></div><button class="ln" id="ln">›</button><button class="lx" id="lx">✕</button></div>
 
@@ -289,5 +327,96 @@ document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('on'))re
 function enq(e){e.preventDefault();const v=id=>$('#'+id).value.trim();
   const t='Hi Weddings by Dinesh! Here are my enquiry details:\n\nName: '+v('n')+'\nPhone: '+v('p')+'\nDate: '+v('d')+'\nOccasion: '+v('o')+'\nVenue: '+(v('v')||'Not specified')+'\nMessage: '+(v('m')||'No additional message');
   window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(t),'_blank');return false}
-port();load();
+/* ═══ QUOTE BUILDER — edit prices here (₹) ═══ */
+const FULL=[['Traditional Photo',10000],['Traditional Video',10000],['Candid Photo',20000],['Candid Video',20000],['Drone',8000],['Live Stream',10000]];
+const MID=[['Traditional Photo',10000],['Traditional Video',10000],['Candid Photo',15000],['Candid Video',15000]];
+const HAL=[['Traditional Photo',8000],['Traditional Video',8000],['Candid Photo',12000],['Candid Video',15000]];
+const EV=[
+ {id:'wedding',name:'The Big Day',m:1,sub:'Your wedding day, the one that started it all.',o:FULL},
+ {id:'engagement',name:'Engagement',sub:'Ring, family and first nerves.',o:[['Traditional Photo',10000],['Traditional Video',10000],['Candid Photo',15000],['Candid Video',15000],['Drone',8000],['Live Stream',10000]]},
+ {id:'pellikoduku',name:'Pellikoduku',sub:'The ceremony on the groom side.',o:MID},
+ {id:'groom_haldi',name:'Groom Haldi',needs:'pellikoduku',sub:'Turmeric, laughter and colour for the groom.',o:HAL},
+ {id:'pellikooturu',name:'Pellikooturu',sub:'The ceremony on the bride side.',o:MID},
+ {id:'bride_haldi',name:'Bride Haldi',needs:'pellikooturu',sub:'Turmeric, laughter and colour for the bride.',o:HAL},
+ {id:'mehendi',name:'Mehendi',sub:'Henna, music and cousins.',o:[['Candid Photo',12000],['Traditional Video',15000]]},
+ {id:'sangeet',name:'Sangeet',sub:'The night everyone dances.',o:[['Traditional Photo',10000],['Traditional Video',10000],['Candid Photo',15000],['Candid Video',20000]]},
+ {id:'reception',name:'Reception',sub:'Blessings, dinner and the long line for photos.',o:[['Traditional Photo',10000],['Traditional Video',10000],['Candid Photo',15000],['Candid Video',15000],['Drone',8000],['Live Stream',10000]]},
+ {id:'prewedding',name:'Pre-Wedding Shoot',sub:'A shoot just for the two of you.',o:[['Photo Only',20000],['Photo & Video',45000]]}
+];
+const ALB=[['Premium Album',20000,'25 sheets in each book'],['Heirloom Album',30000,'25 sheets, our finest binding']];
+const STY=[['Cinematic','A tight highlight film that plays like a trailer.','🎞️'],['Documentary','A longer film that follows the day in full.','🎬']];
+const Q={sel:{},yn:{},style:null,det:{},qi:-1,fin:false};
+const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
+const tot=()=>Object.values(Q.sel).reduce((s,x)=>s+x.p*x.q,0);
+const steps=()=>[{t:'d'},...EV.filter(e=>!e.needs||Q.yn[e.needs]==='yes').map(e=>({t:'e',e})),{t:'a'},{t:'s'}];
+const ico=l=>/drone/i.test(l)?'🚁':/live/i.test(l)?'📡':/video|film/i.test(l)?'🎥':'📷';
+const clr=id=>Object.keys(Q.sel).forEach(k=>{if(k.startsWith(id+':')||(id==='albums'&&k.startsWith('album:')))delete Q.sel[k]});
+function ynRow(id){const c=(v,l,i)=>'<div class="qcard'+(Q.yn[id]===v?' sel':'')+'" data-yn="'+id+'" data-v="'+v+'"><div class="qic">'+i+'</div><span class="qcl">'+l+'</span></div>';return '<div class="qgrid two">'+c('yes','Yes!','💍')+c('no','No','✕')+'</div>'}
+function qr(){
+  const st=steps(),S=$('#qs'),rows=Object.values(Q.sel);
+  $('#qlist').innerHTML=rows.length?rows.map(x=>'<div class="sline"><span>'+esc(x.l)+(x.q>1?' ×'+x.q:'')+'</span><b>'+inr(x.p*x.q)+'</b></div>').join(''):'<p style="font-size:13px;color:rgba(255,255,255,.45)">Pick a service and it appears here.</p>';
+  $('#qt').textContent=$('#qtm').textContent=inr(tot());
+  $('#qd').innerHTML=Q.qi<0?'':st.map((_,i)=>'<i class="'+(i<(Q.fin?st.length:Q.qi)?'dn':(i===Q.qi&&!Q.fin?'on':''))+'"></i>').join('');
+  if(Q.qi<0){S.innerHTML='<div class="qstep"><span class="qlab">Build Your Quote</span><h1 class="qh">How much to capture your wedding?</h1><p class="qsub">Tell us about your celebration. Add the events you\'re having and watch your personalised price update live. Only select what applies to you.</p><button class="qnext" id="qgo">✦ Build Your Quote</button></div>';return}
+  if(Q.fin)return qfin(S);
+  const s=st[Q.qi];let h='<div class="qstep">';
+  if(s.t==='d'){
+    const f=(k,l,ty,ph)=>'<div class="qfl"><label for="d_'+k+'">'+l+'</label><input id="d_'+k+'" data-d="'+k+'" type="'+ty+'" placeholder="'+ph+'" value="'+esc(Q.det[k]||'')+'"></div>';
+    h+='<span class="qlab">First, you two</span><h2 class="qh">Who\'s getting married, when, and where?</h2><p class="qsub">Everything after this is about your wedding, not a generic one.</p><div class="qf">'+f('name','Your Names *','text','Both names')+f('phone','WhatsApp Number *','tel','Your number')+f('date','Wedding Date *','date','')+f('venue','City *','text','Where is it happening?')+f('email','Email (optional)','email','your@email.com')+'</div>';
+  }else if(s.t==='e'){
+    const e=s.e;h+='<span class="qlab">'+(e.m?'Mandatory':'Optional')+'</span><h2 class="qh">'+(e.m?e.name:'Do You Have '+(/^[aeiou]/i.test(e.name)?'an ':'a ')+e.name+'?')+'</h2><p class="qsub">'+e.sub+'</p>';
+    if(!e.m)h+=ynRow(e.id);
+    if(e.m||Q.yn[e.id]==='yes')h+='<div class="qgrid">'+e.o.map(([l,p])=>{const k=e.id+':'+l;return '<div class="qcard'+(Q.sel[k]?' sel':'')+'" data-k="'+esc(k)+'" data-l="'+esc(e.name+' · '+l)+'" data-p="'+p+'"><div class="qic">'+ico(l)+'</div><span class="qcl">'+l+'</span><span class="qcp">'+inr(p)+'</span></div>'}).join('')+'</div>';
+  }else if(s.t==='a'){
+    h+='<span class="qlab">Optional</span><h2 class="qh">Would You Like Albums?</h2><p class="qsub">Timeless keepsakes for you and your family.</p>'+ynRow('albums');
+    if(Q.yn.albums==='yes')h+='<div class="qgrid two">'+ALB.map(([l,p,d])=>{const k='album:'+l,x=Q.sel[k];return '<div class="qcard'+(x?' sel':'')+'" data-k="'+esc(k)+'" data-l="'+esc(l)+'" data-p="'+p+'"><div class="qic">📖</div><span class="qcl">'+l+'</span><span class="qcd">'+d+'</span><span class="qcp">'+inr(p)+'</span><div class="qctr"><button data-q="-1">−</button><b>'+(x?x.q:1)+'</b><button data-q="1">+</button></div></div>'}).join('')+'</div>';
+  }else{
+    h+='<span class="qlab">Mandatory</span><h2 class="qh">Which Shooting Style Do You Prefer?</h2><p class="qsub">Included in your quote at no extra cost.</p><div class="qgrid two">'+STY.map(([l,d,i])=>'<div class="qcard'+(Q.style===l?' sel':'')+'" data-style="'+l+'"><div class="qic">'+i+'</div><span class="qcl">'+l+'</span><span class="qcd">'+d+'</span></div>').join('')+'</div>';
+  }
+  S.innerHTML=h+'<div class="qerr" id="qerr"></div><div class="qbtns"><button class="qnext" id="qnext">'+(Q.qi===st.length-1?'See My Quote →':'Next →')+'</button><button class="qprev" id="qback">'+(Q.qi>0?'← Previous step':'← Back to intro')+'</button></div></div>';
+}
+function qv(){
+  const s=steps()[Q.qi],d=Q.det;
+  if(s.t==='d'){if(!['name','phone','date','venue'].every(k=>d[k]&&d[k].trim()))return 'Please fill in your names, WhatsApp number, date and city.'}
+  else if(s.t==='e'){const e=s.e;if(!e.m){if(!Q.yn[e.id])return 'Please choose yes or no.';if(Q.yn[e.id]==='no')return ''}if(!e.o.some(([l])=>Q.sel[e.id+':'+l]))return 'Please select at least one service.'}
+  else if(s.t==='a'){if(!Q.yn.albums)return 'Please choose yes or no.';if(Q.yn.albums==='yes'&&!Object.keys(Q.sel).some(k=>k.startsWith('album:')))return 'Please select at least one album.'}
+  else if(!Q.style)return 'Please select a style.';
+  return '';
+}
+function qfin(S){
+  const rows=Object.values(Q.sel);
+  S.innerHTML='<div class="qstep qfin"><h2 class="qh">Congratulations!</h2><p class="qsub" style="margin:0 auto 6px">Your estimated investment is</p><p class="qbig">'+inr(tot())+'</p>'
+  +'<div class="qsum"><table><thead><tr><th>Description</th><th>Qty</th><th>Price</th></tr></thead><tbody>'+rows.map(x=>'<tr><td>'+esc(x.l)+'</td><td>'+x.q+'</td><td>'+inr(x.p*x.q)+'</td></tr>').join('')+(Q.style?'<tr><td>Style · '+esc(Q.style)+'</td><td>1</td><td>Included</td></tr>':'')+'</tbody><tfoot><tr><td colspan="2">Total Estimated Price</td><td>'+inr(tot())+'</td></tr></tfoot></table></div>'
+  +'<label class="qterms"><input type="checkbox" id="qtc"> I understand this is an estimate and the final quote is confirmed by the studio.</label><div class="qerr" id="qerr"></div>'
+  +'<div style="display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap"><button class="qnext" id="qsend">Send Quote on WhatsApp ✓</button><button class="qprev" id="qbackf">← Previous step</button></div></div>';
+}
+$('#qs').addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.d;if(k)Q.det[k]=e.target.value});
+$('#qs').addEventListener('click',e=>{
+  const t=e.target,go=()=>{qr();$('#quote').scrollTo({top:0,behavior:'smooth'})},st=steps();
+  if(t.closest('#qgo')){Q.qi=0;Q.fin=false;return go()}
+  const ct=t.closest('[data-q]');
+  if(ct){const c=ct.closest('.qcard'),k=c.dataset.k,d=+ct.dataset.q;if(!Q.sel[k])Q.sel[k]={l:c.dataset.l,p:+c.dataset.p,q:1};else{Q.sel[k].q+=d;if(Q.sel[k].q<1)delete Q.sel[k]}return qr()}
+  const y=t.closest('[data-yn]');
+  if(y){const id=y.dataset.yn;Q.yn[id]=y.dataset.v;if(y.dataset.v==='no'){clr(id);EV.filter(x=>x.needs===id).forEach(x=>{clr(x.id);delete Q.yn[x.id]})}return qr()}
+  const c=t.closest('.qcard');
+  if(c){if(c.dataset.style){Q.style=c.dataset.style;return qr()}const k=c.dataset.k;if(!k)return;if(Q.sel[k])delete Q.sel[k];else Q.sel[k]={l:c.dataset.l,p:+c.dataset.p,q:1};return qr()}
+  if(t.closest('#qnext')){const err=qv();if(err){$('#qerr').textContent=err;setTimeout(()=>{const x=$('#qerr');if(x)x.textContent=''},2800);return}if(Q.qi===st.length-1)Q.fin=true;else Q.qi++;return go()}
+  if(t.closest('#qback')){Q.qi--;return go()}
+  if(t.closest('#qbackf')){Q.fin=false;return go()}
+  if(t.closest('#qsend')){
+    if(tot()<=0){$('#qerr').textContent='Please select at least one service.';return}
+    if(!$('#qtc').checked){$('#qerr').textContent='Please tick the box to continue.';return}
+    const d=Q.det,lines=Object.values(Q.sel).map(x=>'  • '+x.l+(x.q>1?' × '+x.q:'')+' — '+inr(x.p*x.q)).join('\n');
+    const m='📸 *Weddings by Dinesh — New Quote Request*\n━━━━━━━━━━━━━━━━━━━━━\n👤 *Client Details*\nName: '+d.name+'\nPhone: '+d.phone+'\nEmail: '+(d.email||'—')+'\nDate: '+d.date+'\nVenue: '+d.venue+'\n\n📋 *Selected Services*\n'+lines+(Q.style?'\n\n🎞️ Style: '+Q.style:'')+'\n━━━━━━━━━━━━━━━━━━━━━\n💰 *Total Estimated Investment: '+inr(tot())+'*\n━━━━━━━━━━━━━━━━━━━━━\nSubmitted via the website quote builder.';
+    window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(m),'_blank');
+  }
+});
+function route(){
+  const q=location.hash==='#quote';
+  $('#quote').classList.toggle('on',q);document.body.style.overflow=q?'hidden':'';
+  document.title=q?'Build Your Quote — Weddings by Dinesh':'Weddings by Dinesh — Candid Wedding Photography & Films';
+  if(q){$('#quote').scrollTop=0;qr()}
+}
+addEventListener('hashchange',route);
+port();load();route();
 </script></body></html>
